@@ -13,4 +13,4 @@ Desenvolvedor Web em formação focado em transformar ideias em aplicações fun
 
 ## 📫 Vamos nos conectar?
 - **LinkedIn:** [João Cícero](https://www.linkedin.com/in/joaocicerodev)
-- **E-mail:** johnfilthpb2@gmail.com
+- **E-mail:** joaocicero.assis@gmail.com
